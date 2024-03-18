@@ -1,6 +1,8 @@
 The KorGE Asset Manager helps you to organize your game assets, to load and unload
 them on demand.
 
+## Game Asset Types
+
 Game assets can be separated into 4 groups:
 
 - `Common`
@@ -31,6 +33,17 @@ are not needed anymore in the level since the boss emeny will not occure a secon
 time. Thus, a new set of `Special` assets can be loaded for the next secion 
 or boss-fight within the same level. This helps to keep loading times down
 at the beginning of the level since not all assets are loaded at once.
+
+## Game Asset Config
+
+The class `AssetModel` describes the configuration of loadable game assets.
+
+- Image
+- Parallax Background
+- Level Maps(Tiled and LDtk)
+- Sound
+- Font
+
 
 Classes:
 - AssetStore
