@@ -20,8 +20,17 @@ stay in memory and does not need to be loaded again. If the player leaves a
 specific world than the associated `World` asset can be unloaded. Unload of
 old `World` assets is automatically done when loading a new set of `World` assets.
 
+The same like for `World` applies also for the asset types `Level` and `Special`.
+That means assets which are used only in one level can be loaded at the beginning
+of the level as `Level` assets. When the player enters the next level than by
+loading new `Level` Assets the old `Level` Assets are automatically unloaded.
 
-
+`Special` assets can be used within a level to load e.g. sounds and textures
+for a specific boss-fight. Once that enemy was defeated the sounds and textures
+are not needed anymore in the level since the boss emeny will not occure a second
+time. Thus, a new set of `Special` assets can be loaded for the next secion 
+or boss-fight within the same level. This helps to keep loading times down
+at the beginning of the level since not all assets are loaded at once.
 
 Classes:
 - AssetStore
